@@ -12,7 +12,7 @@ El backend, la extracción y la IA comparten la misma base.
 
 | Tecnología | Para qué la usamos |
 |---|---|
-| Python | Lenguaje de los tres servicios: 3.12 en backend y extracción, 3.14 en IA |
+| Python 3.14 | Lenguaje de los tres servicios |
 | FastAPI y Uvicorn | Exponer las API HTTP, con documentación interactiva generada desde el código |
 | Pydantic | Validar los pedidos, la configuración y las respuestas de los modelos |
 
