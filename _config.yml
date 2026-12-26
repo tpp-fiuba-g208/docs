@@ -1,0 +1,11 @@
+title: SMN · Eventos
+description: Documentación técnica de SMN · Eventos, Trabajo Profesional de FIUBA con el Servicio Meteorológico Nacional
+theme: just-the-docs
+url: https://tpp-fiuba-g208.github.io
+lang: es
+
+mermaid:
+  version: "11.17.2"
+
+exclude:
+  - README.md
